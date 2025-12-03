@@ -1,6 +1,6 @@
 # My info
 
-Hi this is Soham Tapse. I build this project in 3 to 4 hrs there are many bugs like some time the ai gooes on loop and frontend also not that good and there is no auth etc. I tried to create only the core function in given time.
+Hi this is Soham Tapse. I build this project in 3 to 4 hrs there are many bugs like some time the ai goes on loop and frontend also not that good and there is no auth etc. I tried to create only the core function in given time.
 
 # Voice Agent Restaurant Booking System
 
